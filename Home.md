@@ -1,3 +1,3 @@
-Welcome to the GraduationWork wiki!
+Welcome to the GraduationWork StoryPot!
 
-#Motivation
+###Motivation
