@@ -6,9 +6,9 @@ Extracted the essential content from a lengthy article and transformed it into 
 
 
 ### <h1>2. Motivation
-* A dyslecix patient <br>
+* A dyslecix patient <br><br>
 Show images for dyslexic patients who don't understand the writing properly
-* Show illustration <br>
+* Show illustration <br><br>
 To show an example illustration 
   like a fairy tale
 
