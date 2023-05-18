@@ -1,4 +1,4 @@
-Welcome to the GraduationWork StoryPot!
+### Introduction
 
 ### Motivation
 * test
