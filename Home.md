@@ -30,12 +30,28 @@ To show an example illustration like a fairy tale
 ![image](https://github.com/YEonleo/GraduationWork/assets/90837906/32b2d87e-4c03-4764-90e2-5f7543467dce)
 
 
+
 * **Translate Summary**
 <br><br>Since the image generation model is learned in English, it is translated into English and entered in the form of Prompt<br><br>
 * **Generate Image**
-<br><br>By using text-to-image model(Stable diffusion) We can get appropriate image<br><br>
+<br><br>By using text-to-image model(Stable diffusion) <br><br>
+![image](https://github.com/YEonleo/GraduationWork/assets/90837906/5b25cf39-6ade-4116-9b7b-b8049266b040)
+
 
 ***
 
-### <h1>4. Improvement
-* test
+### <h1>4. Marketing Plan
+* Growing AI generation image market(3C)
+> With the spread of AI image models, non-major users can easily create AI images<br>
+> However, there is no model that creates images by extracting only the core of several sentences in Korean
+* Marketing Strategy(3C)
+<br><br><br>
+![image](https://github.com/YEonleo/GraduationWork/assets/90837906/8b500b3b-caa8-44e8-8008-73a6814dedac)
+
+* STP
+<br><br><br>
+![image](https://github.com/YEonleo/GraduationWork/assets/90837906/59f255d1-c954-4a26-8703-ca7bdc77a413)
+
+* 4P
+<br><br><br>
+![image](https://github.com/YEonleo/GraduationWork/assets/90837906/f763f0b3-94d3-496e-9475-f6a54d16e454)
