@@ -17,7 +17,8 @@ To show an example illustration like a fairy tale
 ### <h1>3. Implementation
 ![image](https://github.com/YEonleo/GraduationWork/assets/90837906/e7095d60-9ddd-4510-8404-d55ca6d69d44)
 
-* **Analogy style & Summary**
+* **Analogy style**
+* **Extract Summarize**
 * **Translate Summary**
 * **Generate Image**
 
