@@ -15,9 +15,9 @@ Show images for dyslexic patients who don't understand the writing properly <br>
 To show an example illustration like a fairy tale
 
 ### <h1>3. Implementation
-* Analogy style & Summary
-* Translate Summary
-* Generate Image
+*** Analogy style & Summary**
+*** Translate Summary**
+*** Generate Image**
 
 ### <h1>4. Improvement
 * test
