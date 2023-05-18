@@ -10,8 +10,7 @@ Extracted the essential content from a lengthy article and transformed it into 
 Show images for dyslexic patients who don't understand the writing properly <br>
 
 * Show illustration <br><br>
-To show an example illustration 
-  like a fairy tale
+To show an example illustration like a fairy tale
 
 ### <h1>3. Implementation
 * test
